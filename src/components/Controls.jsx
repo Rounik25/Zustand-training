@@ -1,4 +1,4 @@
-import { useBear } from "./store/useBear";
+import { useBear } from "../store/useBear";
 
 export function Controls() {
   const increasePopulation = useBear((state) => state.increasePopulation);

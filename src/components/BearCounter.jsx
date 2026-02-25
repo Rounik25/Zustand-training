@@ -1,4 +1,4 @@
-import { useBear } from "./store/useBear";
+import { useBear } from "../store/useBear";
 
 export function BearCounter() {
   const bears = useBear((state) => state.bears)
