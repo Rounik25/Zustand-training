@@ -1,10 +1,12 @@
-import './App.css';
+import MovingDot from './components/MovingDot';
 import { Game } from './TicTacToe Componenets/Game';
 
 function App() {
   return (
     <>
-      <Game />
+      {/* <Game /> */}
+
+      <MovingDot />
     </>
   )
 }
