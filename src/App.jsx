@@ -1,12 +1,10 @@
 import './App.css';
-import { BearCounter } from './components/BearCounter';
-import { Controls } from './components/Controls';
+import { Game } from './TicTacToe Componenets/Game';
 
 function App() {
   return (
     <>
-      <BearCounter />
-      <Controls />
+      <Game />
     </>
   )
 }
