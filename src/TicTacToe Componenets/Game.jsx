@@ -25,7 +25,7 @@ export function Game() {
                 display: 'flex',
                 flexDirection: 'row',
                 fontFamily: 'monospace',
-                height: '100vh',
+                height: '90vh',
                 justifyContent: 'center',
                 alignItems: 'center',
                 fontSize: '20pt,'
